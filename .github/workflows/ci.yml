@@ -1,0 +1,28 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  testes:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Testes
+        run: |
+          chmod +x bin/ara570
+          ./bin/ara570 --version
+          node --test tests/*.test.ts
+      - name: Demonstração determinística
+        run: ./bin/ara570 demo
+      - name: Gráfico determinístico
+        run: |
+          ./bin/ara570 grafico > /tmp/ara570-grafico.svg
+          diff assets/grafico.svg /tmp/ara570-grafico.svg
+      - name: CLI do domínio
+        run: ./bin/ara570 analisar exemplo/impostos.json > /dev/null
