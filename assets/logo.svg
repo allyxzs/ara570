@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" role="img" aria-label="Logo do ARA 570: calendário fiscal de parede com carimbo">
+  <rect width="240" height="240" rx="28" fill="#b7a583"/>
+  <circle cx="120" cy="26" r="8" fill="#6e5c38"/>
+  <rect x="42" y="40" width="156" height="172" fill="#fbf6e7" stroke="#d8c9a3" stroke-width="3"/>
+  <g fill="none" stroke="#6e5c38" stroke-width="4">
+    <rect x="62" y="28" width="12" height="26" rx="6"/>
+    <rect x="114" y="28" width="12" height="26" rx="6"/>
+    <rect x="166" y="28" width="12" height="26" rx="6"/>
+  </g>
+  <rect x="42" y="54" width="156" height="44" fill="#8c2b1f"/>
+  <text x="120" y="84" text-anchor="middle" font-family="Georgia,serif" font-size="25" font-weight="bold" fill="#f7ead2">570</text>
+  <g stroke="#e2d5ae" stroke-width="2">
+    <path d="M42 130h156M42 162h156M42 194h156M81 98v114M120 98v114M159 98v114"/>
+  </g>
+  <g transform="rotate(-10 120 162)">
+    <rect x="58" y="146" width="124" height="32" rx="5" fill="none" stroke="#b02020" stroke-width="4"/>
+    <text x="120" y="169" text-anchor="middle" font-family="Courier,monospace" font-size="19" font-weight="bold" fill="#b02020">VENCE HOJE</text>
+  </g>
+</svg>
